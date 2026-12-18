@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#142a35">
+    <meta name="description" content="تحميل تطبيق Teacher Notes لإدارة ومتابعة الحضانة على Android.">
+    <title>Teacher Notes | تحميل التطبيق</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        background: #f8f6f0;
+        color: #142a35;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; }
+      a { color: inherit; }
+      .shell { width: min(1120px, calc(100% - 40px)); margin: auto; }
+      header { display: flex; align-items: center; justify-content: space-between; padding: 26px 0; }
+      .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 800; text-decoration: none; letter-spacing: -.03em; }
+      .brand-mark { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; background: #142a35; color: #fff; font-size: 24px; }
+      .header-link { font-size: 14px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #a4b3b8; padding-bottom: 4px; }
+      .hero { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 48px; padding: 62px 0 105px; }
+      .eyebrow { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #d1ded8; border-radius: 999px; padding: 8px 14px; background: #e9f2ed; color: #276447; font-size: 13px; font-weight: 800; }
+      .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #4baf77; }
+      h1 { max-width: 620px; margin: 26px 0 20px; font-size: clamp(42px, 5.6vw, 72px); line-height: 1.14; letter-spacing: -.06em; }
+      .lead { max-width: 590px; margin: 0; color: #51636a; font-size: clamp(17px, 2vw, 20px); line-height: 1.9; }
+      .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 36px; }
+      .primary, .secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 0 24px; border-radius: 15px; font-weight: 800; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+      .primary { background: #e77c58; color: #1b2a2c; box-shadow: 0 14px 30px rgba(195, 98, 65, .18); }
+      .secondary { border: 1px solid #cfd8d5; background: #fff; }
+      .primary:hover, .secondary:hover { transform: translateY(-3px); }
+      .release-note { margin: 16px 0 0; color: #718087; font-size: 13px; }
+      .art { position: relative; min-height: 460px; border-radius: 34px; background: #dcebe4; overflow: hidden; box-shadow: 0 28px 60px rgba(27, 67, 63, .12); }
+      .art::before, .art::after { content: ""; position: absolute; border-radius: 50%; }
+      .art::before { width: 360px; height: 360px; left: -110px; top: -130px; background: #c2e0d0; }
+      .art::after { width: 300px; height: 300px; right: -130px; bottom: -170px; background: #f2b394; }
+      .card { position: absolute; z-index: 1; width: 72%; padding: 25px; background: #fffdfa; border: 1px solid #fff; border-radius: 24px; box-shadow: 0 18px 42px rgba(27, 67, 63, .14); }
+      .card-main { top: 58px; right: 38px; transform: rotate(5deg); }
+      .card-small { bottom: 42px; left: 38px; width: 62%; transform: rotate(-6deg); }
+      .card-top { display: flex; align-items: center; justify-content: space-between; color: #687a80; font-size: 13px; font-weight: 700; }
+      .chip { padding: 6px 10px; border-radius: 999px; background: #e6f4e8; color: #358252; }
+      .card h2 { margin: 25px 0 8px; font-size: 25px; }
+      .card p { color: #708087; margin: 0 0 20px; line-height: 1.7; }
+      .lines span { display: block; height: 10px; margin-top: 11px; border-radius: 10px; background: #e8eeeb; }
+      .lines span:nth-child(2) { width: 75%; }
+      .lines span:nth-child(3) { width: 52%; }
+      .section { padding: 72px 0; border-top: 1px solid #e4e6df; }
+      .section-heading { max-width: 650px; margin-bottom: 32px; }
+      .section-heading h2 { margin: 0 0 10px; font-size: clamp(30px, 3.5vw, 42px); letter-spacing: -.04em; }
+      .section-heading p { margin: 0; color: #63747b; line-height: 1.8; }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .step { padding: 28px; border: 1px solid #e5e7e0; border-radius: 22px; background: #fff; }
+      .number { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #e9f2ed; color: #286848; font-weight: 900; }
+      .step h3 { margin: 22px 0 8px; font-size: 20px; }
+      .step p { margin: 0; color: #68787e; line-height: 1.8; }
+      .security { display: flex; align-items: center; justify-content: space-between; gap: 30px; margin: 8px 0 70px; padding: 30px 36px; border-radius: 24px; background: #142a35; color: #fff; }
+      .security h2 { margin: 0 0 8px; font-size: 24px; }
+      .security p { margin: 0; max-width: 650px; color: #c9d8d9; line-height: 1.8; }
+      .security a { white-space: nowrap; text-decoration: none; font-weight: 800; color: #ffae8f; }
+      footer { display: flex; justify-content: space-between; gap: 16px; padding: 26px 0 40px; border-top: 1px solid #e4e6df; color: #718087; font-size: 14px; }
+      @media (max-width: 850px) {
+        .hero { grid-template-columns: 1fr; padding: 36px 0 70px; gap: 36px; }
+        .art { min-height: 380px; }
+        .grid { grid-template-columns: 1fr; }
+        .security { flex-direction: column; align-items: flex-start; }
+      }
+      @media (max-width: 520px) {
+        .shell { width: min(100% - 28px, 1120px); }
+        header { padding: 18px 0; }
+        .header-link { font-size: 12px; }
+        .art { min-height: 320px; }
+        .card { padding: 18px; }
+        .card-main { top: 32px; right: 20px; }
+        .card-small { left: 18px; bottom: 24px; }
+        .card h2 { font-size: 20px; margin-top: 16px; }
+        .section { padding: 54px 0; }
+        .security { padding: 26px; margin-bottom: 40px; }
+        footer { flex-direction: column; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header>
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✎</span><span>Teacher Notes</span></a>
+        <a class="header-link" href="https://github.com/Mo7amed-fawzy/Teacher_notes">الكود المصدري ↗</a>
+      </header>
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div>
+            <span class="eyebrow">تطبيق Android للحضانة</span>
+            <h1 id="hero-title">كل ملاحظات اليوم الدراسي في مكان واحد.</h1>
+            <p class="lead">Teacher Notes يساعد الإدارة والمعلمين وأولياء الأمور على متابعة الطلاب والمواد وسجلات الدروس بواجهة بسيطة.</p>
+            <div class="actions">
+              <a class="primary" href="https://github.com/Mo7amed-fawzy/Teacher_note/releases/latest/download/teacher-notes-android.apk">تحميل التطبيق لـ Android ↓</a>
+              <a class="secondary" href="https://github.com/Mo7amed-fawzy/Teacher_note/releases/latest">تفاصيل آخر إصدار</a>
+            </div>
+            <p class="release-note">ملف APK من الإصدار الرسمي الموقّع. يعمل على Android 7.0 أو أحدث.</p>
+          </div>
+          <div class="art" aria-hidden="true">
+            <div class="card card-main">
+              <div class="card-top"><span>Teacher Notes</span><span class="chip">اليوم</span></div>
+              <h2>سجلات الدروس</h2>
+              <p>متابعة واضحة لما يتعلمه الطلاب كل يوم.</p>
+              <div class="lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="card card-small">
+              <div class="card-top"><span>متابعة الطلاب</span><span>✦</span></div>
+              <h2>من المدرسة للبيت</h2>
+            </div>
+          </div>
+        </section>
+        <section class="section" aria-labelledby="install-title">
+          <div class="section-heading">
+            <h2 id="install-title">ابدأ في ثلاث خطوات</h2>
+            <p>التحميل يتم من مستودع الإصدارات العام على GitHub. ستحتاج حساباً داخل التطبيق لاستخدام بيانات الحضانة.</p>
+          </div>
+          <div class="grid">
+            <article class="step"><span class="number">١</span><h3>حمّل ملف APK</h3><p>اضغط زر التحميل بالأعلى وانتظر اكتمال التنزيل على هاتف Android.</p></article>
+            <article class="step"><span class="number">٢</span><h3>ثبّت التطبيق</h3><p>افتح الملف واتبع تعليمات Android. قد يطلب السماح بالتثبيت من المتصفح.</p></article>
+            <article class="step"><span class="number">٣</span><h3>تابع التحديثات</h3><p>بعد تسجيل الدخول، استخدم زر تحديث التطبيق من الشاشة الرئيسية لفحص الإصدارات الجديدة.</p></article>
+          </div>
+        </section>
+        <section class="security" aria-labelledby="security-title">
+          <div><h2 id="security-title">تحديثات موثوقة</h2><p>التطبيق يتحقق من توقيع بيانات الإصدار وبصمة ملف APK وشهادة توقيعه قبل فتح أداة تثبيت Android. لو لديك نسخة تجريبية موقعة بمفتاح debug، احذفها مرة واحدة قبل تثبيت هذا الإصدار.</p></div>
+          <a href="https://github.com/Mo7amed-fawzy/Teacher_note/releases/latest">عرض الإصدار ↗</a>
+        </section>
+      </main>
+      <footer><span>© Teacher Notes</span><span>التحميل والتحديثات الرسمية عبر GitHub Releases</span></footer>
+    </div>
+  </body>
+</html>
